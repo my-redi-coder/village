@@ -39,6 +39,7 @@
   function build(b) {
     var a = document.createElement("a");
     a.className = "spot";
+    a.dataset.id = b.id;                        // 건물별 꾸밈(css/40-buildings.css)용
     a.dataset.href = b.href;
     a.target = "_blank";
     a.rel = "noopener";

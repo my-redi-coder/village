@@ -26,13 +26,14 @@ window.VILLAGE = {
     { id: "stadium", label: "문학야구장",             href: "https://my-redi-coder.github.io/munhak/",           x: 272, y: 1300, w: 350 },
     { id: "trophy",  label: "26 후반기 승리 감상평",  href: "https://my-redi-coder.github.io/baseball/",         x: 660, y: 1455, w: 165 },
     { id: "turtle",  label: "사주 · 오늘의 운세",     href: "https://claude.ai/artifact/9sdT6HysSyGjHABLCP6CAf", x: 105, y: 598,  w: 88 },
-    { id: "gym",     label: "운동 일기",              href: "https://claude.ai/artifact/NaJzjS3yASt7vgNjVri9Jk", x: 260, y: 772,  w: 200 }
+    { id: "gym",     label: "운동 일기",              href: "https://claude.ai/artifact/NaJzjS3yASt7vgNjVri9Jk", x: 260, y: 772,  w: 200 },
+    { id: "hospital", label: "엠제이 해부도",         href: "https://claude.ai/artifact/GSPWRu4pjDK9cjoi3R7tEH", x: 987, y: 862, w: 340 }
   ],
 
   // 아직 건물이 없는 빈터 ("공사 예정" 표지판이 서요) — 지금은 없어요
   // 새 동네(오른쪽)의 빈터 5곳 대략 위치 (건물 바닥 중앙 기준):
-  //   위 { x: 1245, y: 640 } · 오른쪽 위 { x: 1450, y: 760 } · 왼쪽 가운데 { x: 1080, y: 880 }
-  //   오른쪽 가운데 { x: 1440, y: 1030 } · 왼쪽 아래 { x: 1100, y: 1230 }   · 전망대 언덕은 오른쪽 아래
+  //   위 { x: 1139, y: 660 } · 오른쪽 위 { x: 1444, y: 775 } · 왼쪽 가운데 = 병원
+  //   오른쪽 가운데 { x: 1434, y: 1045 } · 왼쪽 아래 { x: 1012, y: 1205 }   · 전망대 언덕은 오른쪽 아래
   // 새 빈터가 필요하면 { x: 265, y: 760 } 처럼 한 줄 추가하세요
   lots: []
 };

@@ -30,6 +30,11 @@
   filter: drop-shadow(0 1.2cqw .8cqw rgba(30, 60, 20, .22));
 }
 
+/* 건물별 그림자 조정 — 받침이 넓고 납작한 건물은 바닥에 붙는 짧은 그림자로 (뜬 느낌 방지) */
+.spot[data-id="hospital"] .bld {
+  filter: drop-shadow(0 .25cqw .35cqw rgba(70, 55, 25, .28));
+}
+
 /* 선택 테두리 — 건물보다 조금 더 큰 흰 윤곽 그림(위치·크기는 js/buildings.js 가 자동 계산) */
 .ring {
   position: absolute;
