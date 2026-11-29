@@ -11,7 +11,7 @@
 
 | 층 (아래 → 위) | 하는 일 | 파일 |
 |---|---|---|
-| 0. 배경 지도 | 언덕·길·호수·분수 | `assets/map/background.webp` · `css/10-map.css` |
+| 0. 배경 지도 | 언덕·길·호수·분수 (두 동네가 옆으로 이어진 그림, 좌우로 밀어서 봄) | `assets/map/background.webp` · `css/10-map.css` |
 | 1. 하늘 | 지나가는 새 | `index.html`(`#layer-sky`) · `css/20-sky.css` |
 | 2. 빈터 | "공사 예정" 표지판 | `js/lots.js` · `css/50-lots.css` |
 | 3. 건물 | 건물 그림, 선택 테두리, 두 번 탭 이동 | `assets/buildings/` · `assets/rings/` · `js/buildings.js` · `css/40-buildings.css` |
@@ -53,8 +53,8 @@ village/
 
 **건물 그림만 바꾸기** → `assets/buildings/<id>.webp` 덮어쓰기. 크기가 달라졌다면 테두리도 다시 생성 (위 4번)
 
-**배경 지도 바꾸기** → `assets/map/background.webp` 덮어쓰기.
-단, 새 지도의 가로세로 크기가 864×1821 이 아니면 `js/config.js` 의 `map` 과 `index.html` 의 `<img class="map">` 크기, `tools/make_ring.py` 의 `MAP_W` 를 같이 맞춰 주세요. 하늘·풀 색이 달라지면 `css/00-base.css` 의 `--sky`, `--grass` 도 새 지도 위·아래 색으로 바꿔 주세요.
+**배경 지도 바꾸기** → `assets/map/background.webp` 덮어쓰기. 지금 지도는 1618×1821 (첫 동네 0~864 + 새 동네가 오른쪽에 이어짐, 한 화면 폭 864).
+지도 크기가 바뀌면 `js/config.js` 의 `map`, `index.html` 의 `<img class="map">` 크기, `css/10-map.css` 의 `.wrap` 폭 계산(1618/864), `css/30-title.css` 의 로고 폭을 같이 맞춰 주세요. 하늘·풀 색이 달라지면 `css/00-base.css` 의 `--sky`, `--grass` 도 새 지도 위·아래 색으로 바꿔 주세요.
 
 **표지판 색 바꾸기** → `css/00-base.css`
 

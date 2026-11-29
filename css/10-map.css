@@ -3,12 +3,27 @@
    - .wrap 이 마을 전체 틀이에요. 폭은 최대 540px, 그 안의 모든 크기는 cqw(틀 폭의 1%)로 맞춰져요.
    - 각 레이어(.layer)는 지도 위에 같은 크기로 겹쳐지는 투명 판이에요.
    ───────────────────────────────────────── */
-.wrap {
+/* 한 화면 틀 — 폭은 최대 540px. 그 안의 크기는 cqw(한 화면 폭의 1%)로 맞춰져요.
+   마을 지도는 이 틀보다 옆으로 길어서, 손가락으로 좌우로 밀어 볼 수 있어요. */
+.scroller {
   position: relative;
   max-width: 540px;
   margin: 0 auto;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
   container-type: inline-size;
+}
+.scroller::-webkit-scrollbar { display: none; }
+.scroller.dragging { cursor: grabbing; }
+
+/* 마을 전체 — 지도 폭(1618) ÷ 한 화면 폭(864) 만큼 옆으로 길어요 */
+.wrap {
+  position: relative;
+  width: calc(100cqw * 1618 / 864);
+  overflow: hidden;
   line-height: 0;
 }
 
@@ -31,3 +46,30 @@
 #layer-lots      { z-index: 3; }
 #layer-buildings { z-index: 4; }
 #layer-title     { z-index: 6; }
+
+/* 옆으로 밀어 보라는 안내 — 화면 오른쪽 가운데의 작은 동그라미 */
+.swipe-hint {
+  position: fixed;
+  top: 50%;
+  right: max(10px, calc((100vw - 540px) / 2 + 10px));
+  z-index: 8;
+  width: 38px;
+  height: 38px;
+  margin-top: -19px;
+  border-radius: 50%;
+  background: rgba(255, 252, 240, .9);
+  border: 2.5px solid #8bc06a;
+  box-shadow: 0 3px 8px rgba(30, 70, 20, .25);
+  color: #5a9a40;
+  font: 30px/31px "Jua", sans-serif;
+  text-align: center;
+  pointer-events: none;
+  animation: hint-nudge 1.4s ease-in-out infinite;
+  transition: opacity .4s ease;
+}
+.swipe-hint span { display: inline-block; transform: translateX(1.5px); }
+.swipe-hint.gone { opacity: 0; }
+@keyframes hint-nudge {
+  0%, 100% { transform: translateX(0); }
+  50%      { transform: translateX(6px); }
+}

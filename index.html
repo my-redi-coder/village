@@ -27,10 +27,11 @@
   <link rel="stylesheet" href="css/50-lots.css">
 </head>
 <body>
+  <div class="scroller" id="scroller">
   <main class="wrap" aria-label="Redi’s Village 지도">
 
     <!-- 0. 배경 지도 → assets/map/background.webp -->
-    <img class="map" src="assets/map/background.webp" width="864" height="1821" alt="">
+    <img class="map" src="assets/map/background.webp" width="1618" height="1821" alt="">
 
     <!-- 1. 하늘 (지나가는 새) → css/20-sky.css -->
     <div class="layer" id="layer-sky" aria-hidden="true">
@@ -59,10 +60,15 @@
 
     <p class="sr" id="live" aria-live="polite"></p>
   </main>
+  </div>
+
+  <!-- 옆으로 밀어 보라는 작은 안내 (한 번 밀면 사라져요) → css/10-map.css · js/scroll.js -->
+  <div class="swipe-hint" id="swipe-hint" aria-hidden="true"><span>›</span></div>
 
   <!-- 건물·빈터 목록(config)을 먼저 불러온 뒤 각 레이어 동작을 불러와요 -->
   <script src="js/config.js"></script>
   <script src="js/lots.js"></script>
   <script src="js/buildings.js"></script>
+  <script src="js/scroll.js"></script>
 </body>
 </html>

@@ -5,9 +5,9 @@
    ───────────────────────────────────────── */
 .title {
   position: absolute;
-  left: 3%;
+  left: 1.6%;   /* 첫 동네 하늘에만 떠 있어요 (지도 폭 기준 %) */
   top: 1%;
-  width: 94%;
+  width: 50.2%;
   margin: 0;
   line-height: 0;
   animation: title-bob 6s ease-in-out infinite alternate;

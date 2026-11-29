@@ -5,9 +5,9 @@
 .bird {
   position: absolute;
   top: 8.5%;
-  left: -12%;
+  left: -6%;
   width: 9cqw;
-  animation: bird-fly 34s linear infinite;
+  animation: bird-fly 60s linear infinite;
 }
 .bird svg {
   display: block;
@@ -16,7 +16,7 @@
   animation: bird-flap .5s ease-in-out infinite alternate;
 }
 
-@keyframes bird-fly  { from { transform: translateX(0); } to { transform: translateX(125cqw); } }
+@keyframes bird-fly  { from { transform: translateX(0); } to { transform: translateX(200cqw); } }
 @keyframes bird-flap {
   from { transform: translateY(0) rotate(-3deg); }
   to   { transform: translateY(-1.2cqw) rotate(3deg); }

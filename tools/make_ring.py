@@ -25,7 +25,7 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 
-MAP_W = 864  # js/config.js 의 map.width 와 같아야 해요
+MAP_W = 864  # 한 화면 폭 — js/config.js 의 map.screen 과 같아야 해요
 
 
 def make_ring(src, map_w, stroke_pct=0.55):
