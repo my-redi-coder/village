@@ -28,7 +28,7 @@ window.VILLAGE = {
     { id: "turtle",  label: "사주 · 오늘의 운세",     href: "https://claude.ai/artifact/9sdT6HysSyGjHABLCP6CAf", x: 105, y: 598,  w: 88 },
     { id: "gym",     label: "운동 일기",              href: "https://claude.ai/artifact/NaJzjS3yASt7vgNjVri9Jk", x: 260, y: 772,  w: 200 },
     { id: "hospital", label: "엠제이 해부도",         href: "https://claude.ai/artifact/GSPWRu4pjDK9cjoi3R7tEH", x: 987, y: 862, w: 340 },
-    { id: "beauty",  label: "꾸밈 하우스",            href: "https://claude.ai/artifact/N9BWDWXKbinKXukwyxm1tQ", x: 1444, y: 775, w: 240 }
+    { id: "beauty",  label: "꾸밈 하우스",            href: "https://claude.ai/artifact/N9BWDWXKbinKXukwyxm1tQ", x: 1444, y: 752, w: 232 }
   ],
 
   // 아직 건물이 없는 빈터 ("공사 예정" 표지판이 서요) — 지금은 없어요
